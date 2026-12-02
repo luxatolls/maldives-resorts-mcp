@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "luxatolls",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Connects the agent to the LuxAtolls MCP server: every Maldives resort on LuxAtolls with its starting price, transfer and its cost, meal plans, house reef, marine life and who it suits, plus restaurant menus, atoll guides, flights to Malé and resorts not yet open. Read-only, no login. Includes a trip-planning skill.",
   "author": {
     "name": "LuxAtolls",

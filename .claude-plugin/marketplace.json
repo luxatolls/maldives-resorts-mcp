@@ -12,7 +12,7 @@
       "name": "luxatolls",
       "source": "./",
       "description": "Maldives resorts from LuxAtolls: starting prices, transfers, meal plans, house reefs and who each resort suits, plus restaurant menus, atoll guides, flights to Malé and new openings. Read-only MCP server and a trip-planning skill.",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "homepage": "https://luxatolls.com/mcp/",
       "repository": "https://github.com/luxatolls/maldives-resorts-mcp",
       "license": "MIT",

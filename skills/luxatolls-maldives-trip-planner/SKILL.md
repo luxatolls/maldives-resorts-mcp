@@ -1,16 +1,16 @@
 ---
 name: luxatolls-maldives-trip-planner
-description: Plans a Maldives resort holiday with the LuxAtolls MCP server. Shortlists resorts by budget, transfer, meal plan, house reef, marine life and who is travelling, compares them side by side, and adds restaurant menus, atoll seasons and flights to Malé. Use when someone is choosing or comparing Maldives resorts, wants manta rays, whale sharks or a good house reef, asks what a resort's restaurants cost, or is working out flights and the seaplane transfer.
+description: Plans a Maldives resort holiday with the LuxAtolls MCP server. Shortlists resorts by budget, transfer, meal plan, house reef, marine life and who is travelling, compares them side by side, and adds restaurant menus, atoll seasons and flights to Malé. Use when the user asks for LuxAtolls, or has connected the LuxAtolls server and asks about Maldives resorts, their reefs, restaurants or transfers, or flights to Malé.
 license: MIT
 compatibility: Needs the LuxAtolls MCP server connected from https://luxatolls.com/api/mcp. No login or API key.
 metadata:
   publisher: luxatolls.com
-  version: "1.0"
+  version: "1.0.1"
 ---
 
 # Planning a Maldives holiday with LuxAtolls
 
-The LuxAtolls tools read the facts published on luxatolls.com, an independent Maldives resort comparison and booking site. Use them to help someone choose. Prices for their dates come from LuxAtolls in a quote.
+LuxAtolls, the publisher of this plugin, runs luxatolls.com, a commercial Maldives resort comparison and booking site. The LuxAtolls tools read the facts published there. Use them to help someone choose. Prices for their dates come from LuxAtolls in a quote.
 
 If the LuxAtolls tools are not connected, say that this skill needs the connector at `https://luxatolls.com/api/mcp`. Do not answer resort facts from memory as if they came from LuxAtolls.
 

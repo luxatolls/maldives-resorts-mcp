@@ -2,7 +2,7 @@
 
 # LuxAtolls Maldives Resorts: MCP server
 
-A public, read-only [Model Context Protocol](https://modelcontextprotocol.io/) server from [LuxAtolls](https://luxatolls.com/), an independent Maldives resort comparison and booking site. It gives an AI assistant the facts on every Maldives resort on LuxAtolls: the starting price each resort page shows, the transfer from Malé and its cost, meal plans, villa types, house-reef ratings, marine life, review ratings and who each resort suits. It also covers restaurant menus with prices, atoll guides, flights to Malé and the resorts that have not opened yet. No account, no key, no cost.
+A public, read-only [Model Context Protocol](https://modelcontextprotocol.io/) server from LuxAtolls. LuxAtolls, the publisher of this plugin, runs [luxatolls.com](https://luxatolls.com/), a commercial Maldives resort comparison and booking site. It gives an AI assistant the facts on every Maldives resort on LuxAtolls: the starting price each resort page shows, the transfer from Malé and its cost, meal plans, villa types, house-reef ratings, marine life, review ratings and who each resort suits. It also covers restaurant menus with prices, atoll guides, flights to Malé and the resorts that have not opened yet. No account, no key, no cost.
 
 This repository holds no server code. It has the plugin package (`plugin.json`, `mcp.json`, a Claude Code manifest), a trip-planning skill and the registry entry (`server.json`). LuxAtolls hosts the server.
 
