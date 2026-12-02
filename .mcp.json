@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "luxatolls": {
+      "type": "http",
+      "url": "https://luxatolls.com/api/mcp"
+    }
+  }
+}

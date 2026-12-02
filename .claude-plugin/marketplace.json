@@ -1,0 +1,23 @@
+{
+  "name": "luxatolls",
+  "owner": {
+    "name": "LuxAtolls",
+    "email": "hello@luxatolls.com"
+  },
+  "metadata": {
+    "description": "The LuxAtolls Maldives resorts plugin for Claude Code."
+  },
+  "plugins": [
+    {
+      "name": "luxatolls",
+      "source": "./",
+      "description": "Maldives resorts from LuxAtolls: starting prices, transfers, meal plans, house reefs and who each resort suits, plus restaurant menus, atoll guides, flights to Malé and new openings. Read-only MCP server and a trip-planning skill.",
+      "version": "1.0.0",
+      "homepage": "https://luxatolls.com/mcp/",
+      "repository": "https://github.com/luxatolls/maldives-resorts-mcp",
+      "license": "MIT",
+      "category": "travel",
+      "keywords": ["maldives", "travel", "resorts", "hotels", "trip-planning", "mcp"]
+    }
+  ]
+}
